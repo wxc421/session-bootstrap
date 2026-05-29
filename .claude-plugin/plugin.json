@@ -1,0 +1,7 @@
+{
+  "name": "session-bootstrap",
+  "version": "1.0.0",
+  "description": "Claude Code startup skill: git status + project detection + CodeGraph check",
+  "author": "wxc421",
+  "skills": ["session-bootstrap"]
+}
